@@ -1,0 +1,136 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #0a0f1f;
+    color: white;
+    overflow: hidden;
+}
+
+/* BACKGROUND */
+.bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at top, #1e3a8a, #0a0f1f 60%);
+    z-index: -1;
+}
+
+/* APP CONTAINER */
+.app {
+    width: 60%;
+    height: 90vh;
+    margin: auto;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+/* HEADER */
+.header {
+    padding: 18px;
+    text-align: center;
+    font-size: 26px;   /* 🔥 BIGGER */
+    font-weight: bold;
+    background: rgba(0,0,0,0.3);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* CHAT BOX */
+.chat-box {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* MESSAGES */
+.message {
+    max-width: 75%;
+    padding: 14px 16px;
+    border-radius: 14px;
+    font-size: 17px;   /* 🔥 BIGGER TEXT */
+    line-height: 1.6;
+    animation: pop 0.2s ease;
+}
+
+/* USER MESSAGE */
+.user {
+    align-self: flex-end;
+    background: linear-gradient(135deg, #22c55e, #16a34a);
+    color: black;
+}
+
+/* BOT MESSAGE */
+.bot {
+    align-self: flex-start;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* INPUT AREA */
+.input-area {
+    display: flex;
+    padding: 12px;
+    background: rgba(0,0,0,0.3);
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+/* INPUT BOX */
+input {
+    flex: 1;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    font-size: 16px;   /* 🔥 BIGGER */
+}
+
+/* BUTTONS */
+button {
+    margin-left: 8px;
+    padding: 14px 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #22c55e;
+    color: black;
+    font-weight: bold;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* ANIMATION */
+@keyframes pop {
+    from {
+        transform: translateY(5px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* SCROLLBAR */
+.chat-box::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-box::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+}
